@@ -1,0 +1,22 @@
+{
+  "game": "Racing Jam",
+  "wikidata": "Q18457095",
+  "original": [
+    {
+      "region": "USA",
+      "revision": "GQ676UAC (MAME: racingj)"
+    }
+  ],
+  "system": "Arcade",
+  "type": "recomp",
+  "status": "released",
+  "targets": ["Wii"],
+  "toolchain": "WiiRevs",
+  "project": "Racing Jam for Wii",
+  "approach": "Konami PowerPC 403, SHARC DSP and 68000 sound programs statically translated to C; the Voodoo graphics and sound chips recreated on the Wii",
+  "notes": "Runs natively on a real Wii, launched with the Homebrew Channel. Sideways Wii Remote with tilt steering, Classic Controller and GameCube controller; hand brake; rumble; widescreen; 480p.",
+  "tags": ["konami", "racing", "wii"],
+  "maintainers": [{ "name": "WiiRevs", "link": "https://wiirevs.com" }],
+  "links": [{ "label": "WiiRevs", "url": "https://wiirevs.com" }],
+  "launchers": [{ "path": "racingj.zip", "in": "release", "format": "zip" }]
+}
