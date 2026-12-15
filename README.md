@@ -29,6 +29,10 @@ On a PAL Wii set to 50 Hz, the game asks at each launch whether to switch to 60 
 
 Hold the Wii Remote sideways and tilt it to steer (or use the D-pad's up and down): 1 accelerates, 2 or B brakes, A is the handbrake, the D-pad's right and left shift up and down, and + or - starts (in a race, changes the view). A GameCube controller steers with the stick: R or A accelerates, L or B brakes, X is the handbrake, Y or the D-pad's up shifts up, Z or the D-pad's down shifts down, and Start starts. A Classic Controller steers with the stick (or the D-pad's left and right): R or A accelerates, L or B brakes, Y is the handbrake, X, ZR or the D-pad's up shifts up, ZL or the D-pad's down shifts down, and + or - starts. Only the controller you last used plays and rumbles. HOME (Z+Start on the GameCube controller) opens the menu: controls and buttons, rumble, picture and widescreen, sound, and the race settings.
 
+## Don't redistribute or repackage
+
+Only download WiiRevs releases from this repo's [Releases](../../releases/latest) page or via the [WiiRevs Pit Lane](https://github.com/wiirevs/pitlane) app. The files can't be redistributed or repackaged, so don't share copies, put them in other packs, collections or channel/forwarder injects, or modify the release. We can only help with official releases installed as described above, and a copy from elsewhere may be an old release whose bugs are fixed in the latest release.
+
 ## Feedback
 
 Found a problem or have a question? Use [Issues](../../issues) or [Discussions](../../discussions).
